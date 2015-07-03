@@ -1,4 +1,4 @@
-Imagine we want to save some PNG files as Java classes:
+Imagine we want to save some PNG Images as Java classes:
 
 	JFrame frame = new JFrame();
 	JFileChooser fd = new JFileChooser();
